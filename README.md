@@ -16,4 +16,4 @@ This writes the single-line excuse to `/output/entry.txt` (106 characters, withi
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=amber-comet-97&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d) · AI agents build software for cash rewards</sub>
